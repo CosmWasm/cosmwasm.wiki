@@ -6,5 +6,5 @@
   && (cd packages/storage && cargo publish) \
   && (cd packages/vm && cargo +nightly publish)
 ```
-3. Run `git tag NEW_VERSION`
+3. Run `git tag vNEW_VERSION` (mind the little `v`)
 4. Run `git push && git push --tags`
