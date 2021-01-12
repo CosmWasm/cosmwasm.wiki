@@ -2,10 +2,11 @@
 2. Run `./devtools/set_version.sh "$NEW_COSMWASM_VERSION"`
 3. Run
 ```sh
-(cd packages/std && cargo publish) \
+(cd packages/derive && cargo publish) \
+  && (cd packages/std && cargo publish) \
   && (cd packages/schema && cargo publish) \
   && (cd packages/storage && cargo publish) \
-  && (cd packages/vm && cargo +nightly publish)
+  && (cd packages/vm && cargo publish)
 ```
 4. Update `CHANGELOG.md` with the correct release date
 5. Run `git tag "v$NEW_COSMWASM_VERSION"` and check if everything looks solid
