@@ -2,7 +2,8 @@
 2. Run `./devtools/set_version.sh "$NEW_COSMWASM_VERSION"`
 3. Run
    ```sh
-   (cd packages/derive && cargo publish) \
+   (cd packages/crypto && cargo publish) \
+     && (cd packages/derive && cargo publish) \
      && (cd packages/std && cargo publish) \
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
