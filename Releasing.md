@@ -4,6 +4,7 @@
    ```sh
    (cd packages/crypto && cargo publish) \
      && (cd packages/derive && cargo publish) \
+     && sleep 10 \
      && (cd packages/std && cargo publish) \
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
