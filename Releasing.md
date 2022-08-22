@@ -10,6 +10,7 @@
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
      && (cd packages/vm && cargo publish)
+     && (cd packages/check && cargo publish)
    ```
 4. Update `CHANGELOG.md` with the correct release date and commit changes
 5. Run `git tag "v$NEW_COSMWASM_VERSION"` and check if everything looks solid
