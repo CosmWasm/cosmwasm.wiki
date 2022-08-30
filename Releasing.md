@@ -7,6 +7,7 @@
      && sleep 10 \
      && (cd packages/std && cargo publish) \
      && sleep 10 \
+     && (cd packages/schema-derive && cargo publish) \
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
      && (cd packages/vm && cargo publish) \
