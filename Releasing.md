@@ -12,7 +12,7 @@
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
      && (cd packages/vm && cargo publish) \
-     && sleep 5 \
+     && sleep 15 \
      && (cd packages/check && cargo publish)
    ```
 4. Update `CHANGELOG.md` with the correct release date and commit changes
