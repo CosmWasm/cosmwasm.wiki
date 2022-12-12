@@ -4,15 +4,15 @@
    ```sh
    (cd packages/crypto && cargo publish) \
      && (cd packages/derive && cargo publish) \
-     && sleep 15 \
+     && sleep 30 \
      && (cd packages/std && cargo publish) \
-     && sleep 10 \
+     && sleep 30 \
      && (cd packages/schema-derive && cargo publish) \
-     && sleep 15 \
+     && sleep 30 \
      && (cd packages/schema && cargo publish) \
      && (cd packages/storage && cargo publish) \
      && (cd packages/vm && cargo publish) \
-     && sleep 15 \
+     && sleep 30 \
      && (cd packages/check && cargo publish)
    ```
 4. Update `CHANGELOG.md` with the correct release date and commit changes
