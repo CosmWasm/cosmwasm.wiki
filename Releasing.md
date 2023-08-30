@@ -1,6 +1,6 @@
 1. Run `export NEW_COSMWASM_VERSION=0.10.0-alpha2`
 2. Run `./devtools/set_version.sh "$NEW_COSMWASM_VERSION"`
-3. Update `CHANGELOG.md` with the correct release date and commit changes
+3. Update `CHANGELOG.md` with the correct release date and commit changes. Make sure to update the list at the bottom and run `./devtools/format_md.sh`
 4. Create a PR with these changes
 5. When the PR is merged, checkout the branch they were merged into and run
    ```sh
