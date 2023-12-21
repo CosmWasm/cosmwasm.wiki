@@ -9,7 +9,6 @@
      && (cd packages/std && cargo publish) \
      && (cd packages/schema-derive && cargo publish) \
      && (cd packages/schema && cargo publish) \
-     && (cd packages/storage && cargo publish) \
      && (cd packages/vm && cargo publish) \
      && (cd packages/check && cargo publish)
    ``` 
