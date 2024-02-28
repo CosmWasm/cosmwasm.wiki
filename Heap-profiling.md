@@ -26,3 +26,4 @@ In order to detect memory leaks or excessive memory consumption, we can use DHAT
 
 - [DHAT: a dynamic heap analysis tool](https://valgrind.org/docs/manual/dh-manual.html)
 - [DHAT Viewer](https://nnethercote.github.io/dh_view/dh_view.html)
+- dhat-rs: [GitHub](https://github.com/nnethercote/dhat-rs) [crates.io](https://crates.io/crates/dhat)
