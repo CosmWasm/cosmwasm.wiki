@@ -1,4 +1,4 @@
-In order to detect memory leaks or excessive memory consumption, we can use dhat for heap profiling. This is currently set up in the cosmwasm-vm package.
+In order to detect memory leaks or excessive memory consumption, we can use dhat for heap profiling. This is currently set up in the cosmwasm-vm package. It was used to debug [this memory usage bug in CosmWasm 1.3 and 1.4](https://github.com/CosmWasm/cosmwasm/issues/1978).
 
 ## Getting started
 
