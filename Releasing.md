@@ -1,15 +1,4 @@
-1. Run `export NEW_COSMWASM_VERSION=0.10.0-alpha2`
-2. Run `./devtools/set_version.sh "$NEW_COSMWASM_VERSION"`
-3. Update `CHANGELOG.md` with the correct release date and commit changes. Make sure to update the list at the bottom and run `./devtools/format_md.sh`
-4. Run
-   ```sh
-   (cd packages/crypto && cargo publish) \
-     && (cd packages/derive && cargo publish) \
-     && (cd packages/std && cargo publish) \
-     && (cd packages/schema-derive && cargo publish) \
-     && (cd packages/schema && cargo publish) \
-     && (cd packages/vm && cargo publish) \
-     && (cd packages/check && cargo publish)
-   ``` 
-5. Run `git tag "v$NEW_COSMWASM_VERSION"` on the merge  and check if everything looks solid
-6. Run `git push && git push --tags`
+1. Make sure you have [`cargo-release`](https://github.com/crate-ci/cargo-release) installed
+2. Run `cargo release [patch/minor/major] -x` (`patch`, `minor`, or `major` varying by what version you want to release)
+
+That should be it. The changelog should be automatically updated, the tags created, and releases pushed to crates.io.
