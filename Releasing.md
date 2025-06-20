@@ -15,7 +15,7 @@ That should be it. The changelog should be automatically updated, the tags creat
    (cd packages/vm && cargo publish) && \
    (cd packages/check && cargo publish) && \
    cargo release tag -x && \
-   git push && git push origin $VERSION
+   git push && git push origin v$VERSION
    ```
 
 You might also want to take a look at the `.circleci/config.yml` for any "enable again once x.x is released" todos.
