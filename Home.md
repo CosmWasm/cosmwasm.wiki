@@ -1,1 +1,1 @@
-Welcome to the cosmwasm wiki!
+Welcome to the [cosmwasm](https://github.com/CosmWasm/cosmwasm) Wiki!
