@@ -1,3 +1,5 @@
+# Checks in GitHub workflows
+
 ## Workflow `packages`
 
 List of checks performed in `packages.yml` workflow:
