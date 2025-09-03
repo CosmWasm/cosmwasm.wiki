@@ -1,4 +1,4 @@
-## `packages` workflow
+## Workflow `packages`
 
 List of checks performed in `packages.yml` workflow:
 
@@ -16,7 +16,7 @@ List of checks performed in `packages.yml` workflow:
 | **cosmwasm-vm**            | 1.82.0 stable |  +  |   +    |   +   |   +   |      |           |
 | **cosmwasm-vm-derive**     | 1.82.0 stable |  +  |   +    |   +   |   +   |      |           |
 
-## `contracts` workflow
+## Workflow `contracts`
 
 List of checks performed in `contracts.yml` workflow: 
 
