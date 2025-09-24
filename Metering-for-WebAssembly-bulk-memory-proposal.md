@@ -11,7 +11,7 @@ Instructions introduced in `bulk-memory` proposal:
 - `elem.drop`
 
 > [!IMPORTANT]  
-> There are other "bulk" operators like: 
+> But there are other "bulky" operators like: 
 > - `memory.grow`
 > - `memory.size`
 > - `table.get`
@@ -20,7 +20,7 @@ Instructions introduced in `bulk-memory` proposal:
 > - `table.grow`
 > - `table.fill`
 > 
-> that should be also be taken into consideration for new metering implementation.
+> that should also be taken into consideration for a new metering implementation.
 
 # Semantics of instructions
 
