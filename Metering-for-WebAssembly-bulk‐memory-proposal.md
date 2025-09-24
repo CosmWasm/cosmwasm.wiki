@@ -1,4 +1,4 @@
-## New instructions
+# New instructions
 
 Instructions introduced in `bulk-memory` proposal:
 
@@ -22,9 +22,9 @@ Instructions introduced in `bulk-memory` proposal:
 > 
 > that should be also be taken into consideration for new metering implementation.
 
-## Semantics of instructions
+# Semantics of instructions
 
-### `memory.init`
+## `memory.init`
 
 ```webassembly
 (module
@@ -43,7 +43,7 @@ Instructions introduced in `bulk-memory` proposal:
 > [!NOTE]  
 > Can be handled with the same algorithm as `memory.copy`.
 
-### `memory.grow`
+## `memory.grow`
 
 ```webassembly
 (module
@@ -59,7 +59,7 @@ Instructions introduced in `bulk-memory` proposal:
 > [!NOTE]  
 > On the stack is the number of pages, not bytes, so the `memory.copy` algorithm has to be adjusted.
 
-### `memory.fill`
+## `memory.fill`
 
 ```webassembly
 (module
@@ -77,7 +77,7 @@ Instructions introduced in `bulk-memory` proposal:
 > [!NOTE]  
 > Can be handled with the same algorithm as `memory.copy`.
 
-### `memory.copy`
+## `memory.copy`
 
 ```webassembly
 (module
@@ -100,7 +100,7 @@ Instructions introduced in `bulk-memory` proposal:
 > The check must be performed before executing `memory.copy` instruction!
 > Otherwise, someone could copy memory not having enough gas. 
 
-### `table.init`
+## `table.init`
 
 ```webassembly
 (module
@@ -120,7 +120,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-### `table.grow`
+## `table.grow`
 
 ```webassembly
 (module
@@ -135,7 +135,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-### `table.fill`
+## `table.fill`
 
 ```webassembly
 (module
@@ -151,7 +151,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-### `table.copy`
+## `table.copy`
 
 ```webassembly
 (module
@@ -170,7 +170,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-### `data.drop`
+## `data.drop`
 
 ```webassembly
 (module
@@ -183,7 +183,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-### `elem.drop`
+## `elem.drop`
 
 ```webassembly
 (module
@@ -202,7 +202,7 @@ Instructions introduced in `bulk-memory` proposal:
 )
 ```
 
-## Total cost
+# Total cost
 
 Inputs:
 
