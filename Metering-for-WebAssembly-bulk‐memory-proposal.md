@@ -1,4 +1,6 @@
-## Instructions introduced in `bulk-memory` proposal
+## New instructions
+
+Instructions introduced in `bulk-memory` proposal:
 
 - `memory.copy`
 - `memory.fill`
@@ -200,7 +202,7 @@
 )
 ```
 
-## Total cost calculation for memory operations
+## Total cost
 
 Inputs:
 
