@@ -1,3 +1,4 @@
-**Welcome to [cosmwasm](https://github.com/CosmWasm/cosmwasm) Wiki!**
+If you are a maintainer or contributor, please head to:
 
-- [Releasing](https://github.com/CosmWasm/cosmwasm/wiki/Releasing)
+# https://cosmwasm.github.io/maintainers/
+
